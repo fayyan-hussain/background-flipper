@@ -1,0 +1,17 @@
+body {
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+/* .qwert::before {
+    left: 50%, i !important;;
+    transform: translatex(50%) !important;
+}
+
+.qwert:hover::before {
+    width: 120% !important;
+} */
